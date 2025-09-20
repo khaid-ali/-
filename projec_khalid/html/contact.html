@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>تواصل معنا</title>
+
+  <!-- Bootstrap محلي -->
+  <link rel="stylesheet" href="../libs/bootstrap/css/bootstrap.min.css">
+  <!-- Font Awesome محلي -->
+  <link rel="stylesheet" href="../libs/fontawesome/css/all.min.css">
+  <!-- ملف التنسيقات -->
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="bg-light">
+
+  <div class="container py-5">
+
+    <!-- زر الرجوع للرئيسية -->
+    <div class="mb-4">
+      <a href="./index.html" class="btn btn-outline-primary">
+        <i class="fa-solid fa-house ms-1"></i> العودة للرئيسية
+      </a>
+    </div>
+
+    <h1 class="mb-4">تواصل معنا</h1>
+    <p class="mb-4 text-secondary">املأ النموذج أدناه وسنرد عليك في أقرب وقت.</p>
+
+    <!-- نموذج التواصل -->
+    <form>
+      <div class="mb-3">
+        <label class="form-label">الاسم</label>
+        <input type="text" class="form-control" required minlength="3">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">البريد الإلكتروني</label>
+        <input type="email" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">الرسالة</label>
+        <textarea class="form-control" rows="4" required></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary">إرسال</button>
+    </form>
+
+  </div>
+
+  <!-- سكربتات Bootstrap -->
+  <script src="../libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <!-- ملف جافاسكربت -->
+  <script src="../js/main.js"></script>
+</body>
+</html>

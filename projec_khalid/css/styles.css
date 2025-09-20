@@ -1,0 +1,71 @@
+/* Cairo */
+@font-face{
+  font-family: 'CairoLocal';
+  src: url('../fonts/Cairo/Cairo-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face{
+  font-family: 'CairoLocal';
+  src: url('../fonts/Cairo/Cairo-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Poppins */
+@font-face{
+  font-family: 'PoppinsLocal';
+  src: url('../fonts/Poppins/Poppins-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face{
+  font-family: 'PoppinsLocal';
+  src: url('../fonts/Poppins/Poppins-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* تطبيق الخط الافتراضي */
+html, body{
+  font-family: 'CairoLocal','PoppinsLocal',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+}
+
+/* ترويسة بسيطة */
+.font-check{
+  background: #fff;
+  line-height: 1.9;
+}
+:root{
+  --brand:#0D47A1;
+  --brand-100:#e8f0fe;
+}
+.hero{
+  padding: clamp(2rem, 5vw, 5rem) 0;
+  background: linear-gradient(180deg, var(--brand-100), #f8f9fa);
+}
+.hero-img{ max-height: 420px; object-fit: cover; }
+.navbar .nav-link{ padding-inline: .9rem; }
+.navbar .nav-link.active{ color: var(--brand) !important; font-weight: 700; }
+
+
+/* وضع ليلي بسيط */
+body.dark-mode {
+  background: #121212;
+  color: #f1f1f1;
+}
+
+body.dark-mode .bg-white,
+body.dark-mode .navbar,
+body.dark-mode .card {
+  background: #1f1f1f !important;
+  color: #eaeaea;
+}
+
+body.dark-mode .text-secondary {
+  color: #bdbdbd !important;
+}
